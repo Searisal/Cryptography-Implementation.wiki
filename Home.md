@@ -1,1 +1,1 @@
-Welcome to the Cryptography-Implementation wiki! 
+Welcome to the Cryptography-Implementation wiki! I plan on including a cursory introduction to each of the algorithms in here. The important ciphers which I plan on implementing will be ELGamal Encryption, RSA Encryption, and Elliptic ELGamal Encryption . However, other simpler algorithms may also be implemented for practice as I navigate the earlier chapters of the textbook. 
